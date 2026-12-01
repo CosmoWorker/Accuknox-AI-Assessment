@@ -1,1 +1,2 @@
+# AccuKnox Assessment - AI Security Engineer Trainee
 Using only Python's standard library (`csv` and `sqlite3`), the script opens `users.csv` with `csv.DictReader` to read each user's `name` and `email` while stripping extra whitespace. It initializes a `users` table in `users.db` with a `UNIQUE` constraint on `email` and performs a batch insert using `INSERT OR IGNORE` so repeated runs do not fail on duplicate entries. It then queries and prints all rows from the database to verify the import.
