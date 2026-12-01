@@ -4,5 +4,6 @@ The following 3 repositories highlight API data retrieval & storage, Data Proces
 ## Tools
 * requests
 * sqlite3
+* OpenSearch Library API
 * npoint (Storage bin)
 * matplotlib
